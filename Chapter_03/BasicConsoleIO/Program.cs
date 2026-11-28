@@ -21,6 +21,10 @@ static void GetUserData()
 
     // Restore previous color.
     Console.ForegroundColor = prevColor;
+
+    Console.Write("ENter test: ");
+    string usertest = Console.ReadLine();
+
 }
 
 // Now make use of some format tags.

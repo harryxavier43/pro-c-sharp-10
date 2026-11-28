@@ -23,8 +23,8 @@ static void BasicStringFunctionality()
     Console.WriteLine("firstName in uppercase: {0}", firstName.ToUpper());
     Console.WriteLine("firstName in lowercase: {0}", firstName.ToLower());
     Console.WriteLine("firstName contains the letter y?: {0}",
-      firstName.Contains("y"));
-            Console.WriteLine("New first name: {0}", firstName.Replace("dy", ""));
+    firstName.Contains("y"));
+    Console.WriteLine("New first name: {0}", firstName.Replace("dy", ""));
     Console.WriteLine();
 }
 
@@ -89,8 +89,8 @@ static void StringInterpolation()
     string name = "Soren";
 
     // Using curly bracket syntax.
-    //string greeting = string.Format("\tHello {0} you are {1} years old.", name.ToUpper(), age);
-    //Console.WriteLine(greeting);
+    string greeting = string.Format("\tHello {0} you are {1} years old.", name.ToUpper(), age);
+    Console.WriteLine(greeting);
 
     // Using string interpolation
     string greeting2 = $"\tHello {name.ToUpper()} you are {age} years old.";

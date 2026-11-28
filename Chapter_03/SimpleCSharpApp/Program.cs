@@ -15,6 +15,7 @@ foreach (string arg in args)
 }
 
 // Get arguments using System.Environment.
+//below function captures the complete invocation of program which includes the dll path as well
 string[] theArgs = Environment.GetCommandLineArgs();
 foreach (string arg in theArgs)
 {

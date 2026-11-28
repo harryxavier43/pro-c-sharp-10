@@ -193,6 +193,8 @@ static void ExecuteIfElseUsingConditionalOperator()
 
 static void ConditionalRefExample()
 {
+
+    //need to investigate later
     Console.WriteLine("================ Conditional Ref Operator ===============");
 
     var smallArray = new int[] { 1, 2, 3, 4, 5 };

@@ -10,6 +10,9 @@ namespace CSharp9Strings
             string name = "Soren";
             string greeting = string.Format("\tHello {0} you are {1} years old.", name.ToUpper(), age);
             string greeting2 = $"\tHello {name.ToUpper()} you are {age} years old.";
+
+            Console.WriteLine(greeting);
+            Console.WriteLine(greeting2);
         }
     }
 }

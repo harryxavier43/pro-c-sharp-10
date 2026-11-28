@@ -27,19 +27,20 @@ static void LocalVarDeclarations()
     myString = "This is my character data";
 
     // Declare 3 bools on a single line.
-    bool b1 = true, b2 = false, b3 = b1;
+    bool b1 = true, b2 = false, b3 = b1, b5 = false;
 
     // Very verbose manner in which to declare a bool.
     System.Boolean b4 = false;
 
-    Console.WriteLine("Your data: {0}, {1}, {2}, {3}, {4}, {5}",
-        myInt, myString, b1, b2, b3, b4);
+    Console.WriteLine("Your data: {0}, {1}, {2}, {3}, {4}, {5} , {6}",
+        myInt, myString, b1, b2, b3, b4,b5);
     Console.WriteLine();
 }
 
 static void DefaultDeclarations()
 {
     Console.WriteLine("=> Default Declarations:");
+    //default initialisation on int is zero
     int myInt = default;
     Console.WriteLine(myInt);
 }
@@ -56,7 +57,7 @@ static void NewingDataTypes()
 }
 static void NewingDataTypesWith9()
 {
-    Console.WriteLine("=> Using new to create variables:");
+    Console.WriteLine("=> Using new to create variables 9:");
     bool b = new(); // Set to false.
     int i = new(); // Set to 0.
     double d = new(); // Set to 0.
@@ -73,6 +74,7 @@ static void ObjectFunctionality()
     Console.WriteLine("12.Equals(23) = {0}", 12.Equals(23));
     Console.WriteLine("12.ToString() = {0}", 12.ToString());
     Console.WriteLine("12.GetType() = {0}", 12.GetType());
+    Console.WriteLine("other functions: ", 12.GetTypeCode());
     Console.WriteLine();
 }
 static void DataTypeFunctionality()
@@ -103,6 +105,8 @@ static void CharFunctionality()
         char.IsWhiteSpace("Hello There", 6));
     Console.WriteLine("char.IsPunctuation('?'): {0}",
         char.IsPunctuation('?'));
+    Console.WriteLine("char.IsLower('a'): {0}",
+    char.IsLower(myChar));
     Console.WriteLine();
 }
 static void ParseFromStrings()
